@@ -20,3 +20,7 @@ VITE_API_AI_KEY = "YOUR_OPENAI_API_KEY"
 VITE_USE_LOCAL_CHALLENGES=false
 ```
 4. And finally `npm run dev` to enjoy
+
+## Technical documentation
+
+See [PatchIt! Technical White Paper](docs/PATCHIT_TECHNICAL_WHITE_PAPER.md) for a technical report on the architecture, data model, gameplay lifecycle, challenge generation, execution sandbox, synchronization, security, and deployment gaps.
